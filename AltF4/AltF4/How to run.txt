@@ -1,0 +1,9 @@
+# Model Train
+python run.py --engine team_altf4 --test test_r1.csv --out submission.csv
+
+# Accuracy check
+python validate_rolling.py team_altf4
+
+# Stream lit
+streamlit run app.py
+
